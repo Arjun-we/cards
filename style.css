@@ -1,0 +1,85 @@
+*{
+    margin:0px;
+    padding:0px ;
+   
+    font-family:sans-serif;
+    
+}
+body{
+    background-color: grey;
+}
+
+
+.container{
+    height: 450px;
+    width: 300px;
+    background-color:white;
+    border-radius:5px;
+    margin:100px;
+    margin-left:auto;
+    margin-right: auto;
+    padding: 10px;
+    border: 1px solid black;
+    box-shadow:10px;
+}
+.seller{
+    margin:8px;
+    background-color:whitesmoke;
+    width:fit-content;
+    margin-bottom: 10px;
+
+}
+.image{
+    margin-left:30px;
+    width:fit-content;
+    border:0;
+}
+.prdt{
+    padding-left:70px;
+    border:0;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.ship{
+    border: 0;
+    font-family:'Times New Roman';
+    margin-left: 20px;
+    
+    font-size: small;
+    font-weight:lighter;
+    
+}
+.price{
+    border: 0;
+    font-family:'Times New Roman';
+    margin: 10px;
+    margin-bottom: 5px;
+    margin-top:20px;
+    font-weight:900;
+    font-size: larger;
+    padding-left:10px;
+}
+.btn{
+    background-color:blue;
+    font-size: large;
+    width:100px;
+    border: 0;
+    margin-top: 10px;
+    margin-left: 30px;
+    border-radius: 5px;
+    padding:10px;
+}
+.btd{
+    border: 0;
+    margin-top: 10px;
+}
+.buy{
+    background-color:greenyellow;
+    font-size: large;
+    width:100px;
+    border: 0;
+    margin-top: 20px;
+    margin-left: 20px;
+    border-radius: 5px;
+    padding:10px;
+}
+
