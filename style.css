@@ -6,7 +6,7 @@
     
 }
 body{
-    background-color: grey;
+    background-color: rgb(80, 68, 68);
 }
 
 
@@ -14,13 +14,13 @@ body{
     height: 450px;
     width: 300px;
     background-color:white;
-    border-radius:5px;
+    border-radius:15px;
     margin:100px;
     margin-left:auto;
     margin-right: auto;
     padding: 10px;
     border: 1px solid black;
-    box-shadow:10px;
+    box-shadow:200px black;
 }
 .seller{
     margin:8px;
